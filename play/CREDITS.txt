@@ -1,0 +1,42 @@
+Skyline Swing sound effects — all Creative Commons Zero (CC0 1.0),
+https://creativecommons.org/publicdomain/zero/1.0/ — free to use, modify and
+redistribute, no attribution required. Credited here anyway.
+
+Kenney (www.kenney.nl) — Impact Sounds, RPG Audio, Interface Sounds packs
+(footsteps, impacts, cloth, coins, latch, confirmation, scratch):
+https://kenney.nl/assets/impact-sounds
+https://kenney.nl/assets/rpg-audio
+https://kenney.nl/assets/interface-sounds
+
+OpenGameArt.org:
+- "wind woosh loop" by SketchMan3 — https://opengameart.org/content/wind-whoosh-loop
+- "Short wind sound" by remaxim — https://opengameart.org/content/short-wind-sound
+- "Bird chirping sounds" by syncopika — https://opengameart.org/content/bird-chirping-sounds
+- "High traffic road sounds" by IgnasD — https://opengameart.org/content/high-traffic-road-sounds
+- "Sirens and Alarm Noise" by aquinn — https://opengameart.org/content/sirens-and-alarm-noise
+- "Car signal" by Yaroslav_Novikov — https://opengameart.org/content/car-signal
+- "Swishes Sound Pack" by artisticdude — https://opengameart.org/content/swishes-sound-pack
+
+Files were trimmed, converted to mono OGG, and loop-crossfaded where needed.
+
+reel.ogg (grapple reel-in winch/cable loop) is an original synthesized
+recording made for this game; no third-party audio.
+
+Character voice clips (downloaded free clips, trimmed/loudness-normalized
+to mono OGG; replaced the earlier text-to-speech lines in v3.5.2):
+- voice_fly2, voice_boost1/2, voice_grunt1/2, voice_whoo, voice_yeah:
+  "Male Grunt/Yelling sounds" by HaelDB, CC0 (also offered OGA-BY 3.0;
+  used under CC0) — https://opengameart.org/content/male-gruntyelling-sounds
+  (files 3yell15, 3yell1, 3yell9, 3grunt3, 3grunt4, 3yell12, 3yell14)
+- voice_effort1/2, voice_oof1/2:
+  "15 vocal male strain/hurt/pain/jump sounds" by qubodup, CC0 —
+  https://opengameart.org/content/15-vocal-male-strainhurtpainjump-sounds
+  (files slightscream-06, -08, -01, -03)
+- voice_bored2: "Breathing Tired" by mikeask, CC0 —
+  https://opengameart.org/content/breathing-tired
+- voice_bored1: "Yawn" by spookymodem, CC-BY 3.0 —
+  https://opengameart.org/content/yawn
+  https://creativecommons.org/licenses/by/3.0/
+- voice_fly1: "Character Quotes" (LAUGH) by Brandon Morris, CC-BY 3.0 —
+  https://opengameart.org/content/character-quotes
+  https://creativecommons.org/licenses/by/3.0/
