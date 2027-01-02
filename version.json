@@ -1,1 +1,1 @@
-{"versionCode": 55, "versionName": "6.8.3", "apkUrl": "https://github.com/gamergoneblind/SkylineSwing-releases/releases/download/v55/SkylineSwing683.apk", "notes": "Anchor Chain runs the line a little faster at a steady speed, with a little hop off the final anchor."}
+{"versionCode": 56, "versionName": "6.8.4", "apkUrl": "https://github.com/gamergoneblind/SkylineSwing-releases/releases/download/v56/SkylineSwing684.apk", "notes": "Anchor Chain: throw new anchors while riding to guide the line; the ride extends onto them, hop only at the true final anchor."}
